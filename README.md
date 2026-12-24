@@ -1,3 +1,5 @@
+<!-- mcp-name: io.github.SimoesCTT/aera-quantum-mcp -->
+
 # AERA / CTT Quantum Engine MCP
 
 Quantum circuit simulation for AI agents: statevector simulator (classical simulation, no quantum hardware, no speedup claim) based on Americo's CTT Quantum Engine / AERA work.
