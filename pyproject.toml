@@ -1,5 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name="aera-quantum-mcp"
-version="1.0.0"
-description="Quantum circuit simulation for AI agents: statevector simulator (classical simulation, no quantum hardware, no speedup claim) based on Americo's CTT Quantum Engine / AERA work."
-requires-python=">=3.9"
+name = "aera-quantum-mcp"
+version = "1.0.0"
+description = "Classical quantum circuit simulation for AI agents, up to 10 qubits."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+aera-quantum-mcp = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]
