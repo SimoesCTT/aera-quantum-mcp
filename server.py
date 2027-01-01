@@ -7,7 +7,7 @@ def serve(name, tools, handlers):
         except: continue
         mid=req.get("id"); method=req.get("method","")
         if method=="initialize":
-            result={"protocolVersion":"2024-11-05","capabilities":{"tools":{}},"serverInfo":{"name":name,"version":"1.0.0"}}
+            result={"protocolVersion":"2024-11-05","capabilities":{"tools":{}},"serverInfo":{"name":name,"version":"1.1.0"}}
         elif method=="tools/list": result={"tools":tools}
         elif method=="tools/call":
             p=req.get("params",{}); fn=handlers.get(p.get("name"))
